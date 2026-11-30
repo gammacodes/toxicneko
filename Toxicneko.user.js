@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Toxicneko
 // @namespace    http://tampermonkey.net/
-// @version      2026.11.30_1
+// @version      2026.11.30
 // @description  Oneko, right into any pages.
 // @author       GammaCodes
 // @match        https://*/*
