@@ -1,5 +1,5 @@
 # toxicneko
-![Static Badge](https://img.shields.io/badge/version-2026.11.30_1-pink)
+![Static Badge](https://img.shields.io/badge/version-2026.11.30-pink)
 
 Userscript port of oneko.
 
